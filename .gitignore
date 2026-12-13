@@ -1,0 +1,3 @@
+node_modules/
+/fyp2_laravel/vendor/
+.env
